@@ -182,7 +182,7 @@ Project Structure
 
 The project is organized into several modules and directories to promote modularity and maintainability:
 
-    financial_alchemist/
+    lautech-team-project-csc202-group08/
     ├── main.py                             # Main entry point, handles CLI menu and user interaction flow.
     ├── financial_calculators/              # Contains classes for core financial calculations.
     │   ├── __init__.py
@@ -295,5 +295,6 @@ Future Enhancements
     More Report Customization: Allow users to select specific data points or analyses to include in reports.
 
     User Profiles/Data Storage: Implement a simple database (e.g., SQLite) or more structured JSON storage to save user inputs and generated reports persistently across sessions.
+
 
     Interactive Charts (Text-based): For CLI, consider generating simple ASCII-art charts for visual representation of data (e.g., loan balance over time).
